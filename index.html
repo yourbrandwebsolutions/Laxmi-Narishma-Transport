@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Premium Taxi Service in Hyderabad. 24/7 Reliable Cabs, Verified Drivers, and Transparent Pricing.">
+    <title>Laxmi Narsimha Travels | Premium Taxi Service Hyderabad</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <!-- Logo -->
+            <a href="index.html" class="logo">Laxmi Narsimha <span>Travels</span></a>
+
+            <!-- Mobile Hamburger -->
+            <div class="hamburger"><i data-lucide="menu"></i></div>
+
+            <!-- Navigation -->
+            <nav class="nav-links">
+                <!-- Close Button (Mobile Only) -->
+                <div class="hamburger close-menu"><i data-lucide="x"></i></div>
+
+                <a href="index.html" class="nav-item active">Home</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="fleet.html" class="nav-item">Fleet</a>
+                <a href="pricing.html" class="nav-item">Pricing</a>
+                <a href="about.html" class="nav-item">About Us</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+
+                <a href="https://wa.me/919640368633" class="btn-book-nav">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero"
+        style="position: relative; min-height: 100vh; display: flex; align-items: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=2000'); background-size: cover; background-position: center; padding-top: 80px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 50px; align-items: center;"
+                class="hero-layout">
+                <div class="hero-text fade-in-up">
+                    <h1 style="font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px;">Premium Taxi Service in <span
+                            class="text-yellow">Hyderabad</span></h1>
+                    <p style="font-size: 1.2rem; color: rgba(255,255,255,0.9); margin-bottom: 30px;">Ride Smart. Ride
+                        Safe. 24/7 Reliable cabs at your doorstep.</p>
+
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                        <a href="#quick-booking" class="btn btn-primary pulse-glow">Book on WhatsApp</a>
+                        <a href="tel:09640368633" class="btn btn-outline">Call: 096403 68633</a>
+                    </div>
+
+                    <div style="display: flex; gap: 20px; margin-top: 30px; color: #ccc;">
+                        <span style="display: flex; gap: 8px;"><i data-lucide="shield-check" color="#FFD700"></i>
+                            Verified Drivers</span>
+                        <span style="display: flex; gap: 8px;"><i data-lucide="clock" color="#FFD700"></i> 24/7
+                            Support</span>
+                    </div>
+                </div>
+
+                <!-- Embedded Form -->
+                <div class="glass-card fade-in-up delay-200" style="padding: 30px; border-radius: 20px;"
+                    id="quick-booking">
+                    <h3 style="margin-bottom: 20px; color: var(--primary-yellow);">Quick Booking</h3>
+                    <form id="hero-booking-form">
+                        <div style="display: grid; gap: 15px;">
+                            <input type="text" id="h-pickup"
+                                style="width: 100%; padding: 15px; background: #1e1e1e; border: none; border-radius: 8px; color: white;"
+                                placeholder="Pickup Location" required>
+                            <input type="text" id="h-drop"
+                                style="width: 100%; padding: 15px; background: #1e1e1e; border: none; border-radius: 8px; color: white;"
+                                placeholder="Drop Location" required>
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                                <input type="date" id="h-date"
+                                    style="width: 100%; padding: 15px; background: #1e1e1e; border: none; border-radius: 8px; color: white;"
+                                    required>
+                                <input type="time" id="h-time"
+                                    style="width: 100%; padding: 15px; background: #1e1e1e; border: none; border-radius: 8px; color: white;"
+                                    required>
+                            </div>
+                            <input type="tel" id="h-phone"
+                                style="width: 100%; padding: 15px; background: #1e1e1e; border: none; border-radius: 8px; color: white;"
+                                placeholder="Phone Number" required maxlength="10">
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Get Quote on
+                                WhatsApp</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding" style="background: #151515;">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px;">Why Choose Us</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <div class="glass-card" style="padding: 30px; text-align: center;">
+                    <i data-lucide="clock" size="48" color="#FFD700" style="margin-bottom: 20px;"></i>
+                    <h4>24/7 Availability</h4>
+                    <p style="color: #ccc; margin-top: 10px;">Round-the-clock service.</p>
+                </div>
+                <!-- More items usually here -->
+                <div class="glass-card" style="padding: 30px; text-align: center;">
+                    <i data-lucide="shield-check" size="48" color="#FFD700" style="margin-bottom: 20px;"></i>
+                    <h4>Verified Drivers</h4>
+                    <p style="color: #ccc; margin-top: 10px;">Safe & Professional.</p>
+                </div>
+                <div class="glass-card" style="padding: 30px; text-align: center;">
+                    <i data-lucide="indian-rupee" size="48" color="#FFD700" style="margin-bottom: 20px;"></i>
+                    <h4>Transparent Pricing</h4>
+                    <p style="color: #ccc; margin-top: 10px;">No hidden charges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial / CTA Area -->
+    <section class="section-padding"
+        style="background: linear-gradient(135deg, var(--primary-yellow), #FFC107); color: black;">
+        <div class="container" style="text-align: center;">
+            <h2 style="color: black; margin-bottom: 20px;">Need a Ride Right Now?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; font-weight: 500;">Book instantly via WhatsApp. No
+                waiting.</p>
+            <a href="https://wa.me/919640368633" class="btn" style="background: black; color: white;">WhatsApp Us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Col 1: Company -->
+                <div class="footer-col">
+                    <h4 style="color: var(--primary-yellow);">Laxmi Narsimha Travels</h4>
+                    <p class="footer-desc">Premium taxi services in Hyderabad and Secunderabad. We ensure safe,
+                        reliable, and comfortable rides for all your travel needs.</p>
+                </div>
+
+                <!-- Col 2: Links -->
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="fleet.html">Our Fleet</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact -->
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-row">
+                        <i data-lucide="map-pin" color="#FFD700"></i>
+                        <span>Old Bowenpally, Hyderabad</span>
+                    </div>
+                    <div class="contact-row">
+                        <i data-lucide="phone" color="#FFD700"></i>
+                        <span>+91 96403 68633</span>
+                    </div>
+                    <div class="contact-row">
+                        <i data-lucide="mail" color="#FFD700"></i>
+                        <span>info@lxtravels.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 Laxmi Narsimha Travels. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:09640368633" class="float-btn btn-call-float">
+            <i data-lucide="phone"></i>
+        </a>
+        <a href="https://wa.me/919640368633?text=Hi,%20I%20want%20to%20book%20a%20taxi."
+            class="float-btn btn-whatsapp-float">
+            <i data-lucide="message-circle" style="fill: white;"></i>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('hero-booking-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const pickup = document.getElementById('h-pickup').value;
+            const drop = document.getElementById('h-drop').value;
+            const phone = document.getElementById('h-phone').value;
+            window.open(`https://wa.me/919640368633?text=Booking From ${pickup} to ${drop}. Ph: ${phone}`, '_blank');
+        });
+    </script>
+</body>
+
+</html>

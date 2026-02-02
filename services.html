@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Laxmi Narsimha Travels</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .service-card-v2 {
+            display: grid;
+            grid-template-columns: 1fr;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: transform 0.4s;
+        }
+
+        @media (min-width: 768px) {
+            .service-card-v2 {
+                grid-template-columns: 1fr 1.2fr;
+            }
+        }
+
+        .service-img {
+            min-height: 250px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-content {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .feature-tag {
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.1);
+            color: var(--primary-yellow);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Laxmi Narsimha <span>Travels</span></a>
+            <div class="hamburger"><i data-lucide="menu"></i></div>
+            <nav class="nav-links">
+                <div class="hamburger close-menu"><i data-lucide="x"></i></div>
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="services.html" class="nav-item active">Services</a>
+                <a href="fleet.html" class="nav-item">Fleet</a>
+                <a href="pricing.html" class="nav-item">Pricing</a>
+                <a href="about.html" class="nav-item">About Us</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <a href="https://wa.me/919640368633" class="btn-book-nav">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div
+        style="padding-top: 150px; text-align: center; padding-bottom: 50px; background: linear-gradient(to bottom, #000, #1a1a1a);">
+        <h1 class="fade-in-up">Our Premium <span class="text-yellow">Services</span></h1>
+        <p class="fade-in-up delay-100" style="color: #ccc;">Tailored transport solutions for every need.</p>
+    </div>
+
+    <section class="section-padding" style="background: #1a1a1a;">
+        <div class="container" style="display: grid; gap: 50px;">
+            <!-- Service 1: Local -->
+            <div class="glass-card service-card-v2 animate-on-scroll">
+                <div class="service-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=800');">
+                </div>
+                <div class="service-content">
+                    <h3><i data-lucide="building-2" color="#FFD700"></i> Local City Taxi</h3>
+                    <p style="color: #ccc; margin: 20px 0;">Navigate Hyderabad with ease. Whether it's a shopping spree
+                        or a business meeting.</p>
+                    <div style="margin-bottom: 25px;">
+                        <span class="feature-tag">Hourly Packages</span>
+                        <span class="feature-tag">Point to Point</span>
+                    </div>
+                    <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20a%20Local%20Ride"
+                        class="btn btn-primary" style="width: fit-content;">Book Local Ride</a>
+                </div>
+            </div>
+
+            <!-- Service 2: Airport -->
+            <div class="glass-card service-card-v2 animate-on-scroll">
+                <div class="service-content" style="order: 2;">
+                    <h3><i data-lucide="plane" color="#FFD700"></i> Airport Transfers</h3>
+                    <p style="color: #ccc; margin: 20px 0;">Stress-free pickups and drops to Rajiv Gandhi International
+                        Airport.</p>
+                    <div style="margin-bottom: 25px;">
+                        <span class="feature-tag">Flat Rates</span>
+                        <span class="feature-tag">Flight Tracking</span>
+                    </div>
+                    <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20an%20Airport%20Transfer"
+                        class="btn btn-primary" style="width: fit-content;">Book Airport Ride</a>
+                </div>
+                <div class="service-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=800'); order: 1;">
+                </div>
+            </div>
+
+            <!-- Service 3: Outstation -->
+            <div class="glass-card service-card-v2 animate-on-scroll">
+                <div class="service-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=800');">
+                </div>
+                <div class="service-content">
+                    <h3><i data-lucide="map" color="#FFD700"></i> Outstation Cabs</h3>
+                    <p style="color: #ccc; margin: 20px 0;">Plan your weekend getaways or long business trips
+                        comfortably.</p>
+                    <div style="margin-bottom: 25px;">
+                        <span class="feature-tag">One Way Drops</span>
+                        <span class="feature-tag">Round Trips</span>
+                    </div>
+                    <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20an%20Outstation%20Cab"
+                        class="btn btn-primary" style="width: fit-content;">Book Outstation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4 style="color: var(--primary-yellow);">Laxmi Narsimha Travels</h4>
+                    <p class="footer-desc">Premium taxi services in Hyderabad and Secunderabad.</p>
+                </div>
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="fleet.html">Our Fleet</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-row"><i data-lucide="phone" color="#FFD700"></i><span>+91 96403 68633</span>
+                    </div>
+                    <div class="contact-row"><i data-lucide="mail" color="#FFD700"></i><span>info@lxtravels.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Laxmi Narsimha Travels. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="tel:09640368633" class="float-btn btn-call-float"><i data-lucide="phone"></i></a>
+        <a href="https://wa.me/919640368633" class="float-btn btn-whatsapp-float"><i data-lucide="message-circle"
+                style="fill: white;"></i></a>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

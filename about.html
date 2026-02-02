@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Laxmi Narsimha Travels</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .stat-item h2 {
+            font-size: 2.5rem;
+            color: var(--primary-yellow);
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Laxmi Narsimha <span>Travels</span></a>
+            <div class="hamburger"><i data-lucide="menu"></i></div>
+            <nav class="nav-links">
+                <div class="hamburger close-menu"><i data-lucide="x"></i></div>
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="fleet.html" class="nav-item">Fleet</a>
+                <a href="pricing.html" class="nav-item">Pricing</a>
+                <a href="about.html" class="nav-item active">About Us</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <a href="https://wa.me/919640368633" class="btn-book-nav">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div style="padding-top: 150px; text-align: center; padding-bottom: 50px;">
+        <h1 class="fade-in-up">Who We <span class="text-yellow">Are</span></h1>
+        <p class="fade-in-up delay-100">Hyderabad's most trusted travel partner.</p>
+    </div>
+
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr; gap: 50px; align-items: center;">
+                <div class="glass-card fade-in-up" style="padding: 40px;">
+                    <h3>Our Story</h3>
+                    <p style="color: #ccc; margin-top: 20px; line-height: 1.8;">
+                        Started with a mission to regularize taxi services in Hyderabad, Laxmi Narsimha Travels has
+                        grown into a premium fleet provider.
+                        We believe in safety, punctuality, and comfort above all else.
+                    </p>
+
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h2>5+</h2>
+                            <p>Years Service</p>
+                        </div>
+                        <div class="stat-item">
+                            <h2>10k+</h2>
+                            <p>Happy Rides</p>
+                        </div>
+                        <div class="stat-item">
+                            <h2>4.9</h2>
+                            <p>Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="values-grid animate-on-scroll">
+                <div class="glass-card" style="padding: 30px; text-align: center;">
+                    <i data-lucide="shield" size="40" color="#FFD700"></i>
+                    <h4 style="margin-top: 20px;">Safety First</h4>
+                </div>
+                <div class="glass-card" style="padding: 30px; text-align: center;">
+                    <i data-lucide="clock" size="40" color="#FFD700"></i>
+                    <h4 style="margin-top: 20px;">On Time</h4>
+                </div>
+                <div class="glass-card" style="padding: 30px; text-align: center;">
+                    <i data-lucide="smile" size="40" color="#FFD700"></i>
+                    <h4 style="margin-top: 20px;">Courteous</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Col 1 -->
+                <div class="footer-col">
+                    <h4 style="color: var(--primary-yellow);">Laxmi Narsimha Travels</h4>
+                    <p class="footer-desc">Premium taxi services in Hyderabad.</p>
+                </div>
+                <!-- Col 2 -->
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="fleet.html">Our Fleet</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-row"><i data-lucide="phone" color="#FFD700"></i><span>+91 96403 68633</span>
+                    </div>
+                    <div class="contact-row"><i data-lucide="mail" color="#FFD700"></i><span>info@lxtravels.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Laxmi Narsimha Travels. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="tel:09640368633" class="float-btn btn-call-float"><i data-lucide="phone"></i></a>
+        <a href="https://wa.me/919640368633" class="float-btn btn-whatsapp-float"><i data-lucide="message-circle"
+                style="fill: white;"></i></a>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Fleet | Laxmi Narsimha Travels</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .fleet-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            padding-bottom: 50px;
+        }
+
+        @media (max-width: 991px) {
+            .fleet-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .flip-card {
+            background-color: transparent;
+            height: 520px;
+            perspective: 1000px;
+        }
+
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-card-front,
+        .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .flip-card-front {
+            background-color: #1a1a1a;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .fleet-img-wrapper {
+            height: 65%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .fleet-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .flip-card:hover .fleet-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .fleet-info-front {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(to top, #0a0a0a, #1a1a1a);
+        }
+
+        .flip-hint {
+            margin-top: auto;
+            color: var(--primary-yellow);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .flip-card-back {
+            background: linear-gradient(145deg, #151515, #000);
+            color: white;
+            transform: rotateY(180deg);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.8);
+        }
+
+        .specs-container {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .spec-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.4;
+        }
+
+        .spec-label {
+            color: white;
+            font-weight: 600;
+            min-width: 80px;
+        }
+
+        .spec-icon {
+            color: var(--primary-yellow);
+            min-width: 20px;
+        }
+
+        .feature-bullets li {
+            font-size: 0.85rem;
+            color: #b0b0b0;
+            margin-bottom: 4px;
+            list-style: none;
+            display: flex;
+            gap: 8px;
+        }
+
+        .feature-bullets li::before {
+            content: "•";
+            color: var(--primary-yellow);
+        }
+
+        .btn-book-card {
+            background: var(--primary-yellow);
+            color: black;
+            font-weight: 700;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: 0.3s;
+            text-decoration: none;
+            margin-top: auto;
+        }
+
+        .btn-book-card:hover {
+            background: #FFC107;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Laxmi Narsimha <span>Travels</span></a>
+            <div class="hamburger"><i data-lucide="menu"></i></div>
+            <nav class="nav-links">
+                <div class="hamburger close-menu"><i data-lucide="x"></i></div>
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="fleet.html" class="nav-item active">Fleet</a>
+                <a href="pricing.html" class="nav-item">Pricing</a>
+                <a href="about.html" class="nav-item">About Us</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <a href="https://wa.me/919640368633" class="btn-book-nav">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div style="padding-top: 150px; text-align: center; padding-bottom: 50px;">
+        <h1 class="fade-in-up">Our <span class="text-yellow">Fleet</span></h1>
+        <p class="fade-in-up delay-100">Clean, maintained, and comfortable cars for every budget.</p>
+    </div>
+
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="fleet-grid">
+
+                <!-- 1. Hatchback -->
+                <div class="flip-card animate-on-scroll">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="fleet-img-wrapper"><img src="Hatchback.png" alt="Hatchback"></div>
+                            <div class="fleet-info-front">
+                                <h3>Hatchback</h3>
+                                <p style="color: #aaa; margin-top: 5px;">Swift, WagonR, Celerio</p>
+                                <div class="flip-hint">Flip to see specs <i data-lucide="arrow-right" size="16"></i>
+                                </div>
+                                <button class="btn-view-specs-mobile">Tap to View Specs</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3
+                            style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                            Hatchback Specs</h3>
+
+                        <div class="specs-container">
+                            <div class="spec-item"><i data-lucide="users" class="spec-icon"></i>
+                                <div><span class="spec-label">Capacity:</span> 4 Passengers</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="thermometer" class="spec-icon"></i>
+                                <div><span class="spec-label">Climate:</span> Air Conditioned</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="briefcase" class="spec-icon"></i>
+                                <div><span class="spec-label">Luggage:</span> 2 Medium Bags</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="music" class="spec-icon"></i>
+                                <div>
+                                    <span class="spec-label">Features:</span>
+                                    <ul class="feature-bullets" style="padding: 0; margin-top: 5px;">
+                                        <li>Music System</li>
+                                        <li>Clean Interiors</li>
+                                        <li>Budget Friendly</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="indian-rupee" class="spec-icon"></i>
+                                <div><span class="spec-label">Rate:</span> Starts ₹12/km</div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20a%20Hatchback"
+                            class="btn-book-card">Book Hatchback</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Sedan -->
+            <div class="flip-card animate-on-scroll delay-100">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fleet-img-wrapper"><img src="Sedan.jpg" alt="Sedan"></div>
+                        <div class="fleet-info-front">
+                            <h3>Sedan</h3>
+                            <p style="color: #aaa; margin-top: 5px;">Dzire, Etios, Xcent</p>
+                            <div class="flip-hint">Flip to see specs <i data-lucide="arrow-right" size="16"></i>
+                            </div>
+                            <button class="btn-view-specs-mobile">Tap to View Specs</button>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3
+                            style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                            Sedan Specs</h3>
+
+                        <div class="specs-container">
+                            <div class="spec-item"><i data-lucide="users" class="spec-icon"></i>
+                                <div><span class="spec-label">Capacity:</span> 4+1 Passengers</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="thermometer" class="spec-icon"></i>
+                                <div><span class="spec-label">Climate:</span> Premium AC</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="briefcase" class="spec-icon"></i>
+                                <div><span class="spec-label">Luggage:</span> 3 Large Bags</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="music" class="spec-icon"></i>
+                                <div>
+                                    <span class="spec-label">Features:</span>
+                                    <ul class="feature-bullets" style="padding: 0; margin-top: 5px;">
+                                        <li>USB Charging</li>
+                                        <li>Extra Legroom</li>
+                                        <li>Comfortable Seats</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="indian-rupee" class="spec-icon"></i>
+                                <div><span class="spec-label">Rate:</span> Starts ₹13/km</div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20a%20Sedan"
+                            class="btn-book-card">Book Sedan</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. SUV -->
+            <div class="flip-card animate-on-scroll">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fleet-img-wrapper"><img src="SUV.jpg" alt="SUV"></div>
+                        <div class="fleet-info-front">
+                            <h3>SUV</h3>
+                            <p style="color: #aaa; margin-top: 5px;">Innova Crysta, Ertiga</p>
+                            <div class="flip-hint">Flip to see specs <i data-lucide="arrow-right" size="16"></i>
+                            </div>
+                            <button class="btn-view-specs-mobile">Tap to View Specs</button>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3
+                            style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                            SUV Specs</h3>
+
+                        <div class="specs-container">
+                            <div class="spec-item"><i data-lucide="users" class="spec-icon"></i>
+                                <div><span class="spec-label">Capacity:</span> 6-7 Passengers</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="thermometer" class="spec-icon"></i>
+                                <div><span class="spec-label">Climate:</span> Dual AC</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="briefcase" class="spec-icon"></i>
+                                <div><span class="spec-label">Luggage:</span> 4-5 Large Bags</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="star" class="spec-icon"></i>
+                                <div>
+                                    <span class="spec-label">Features:</span>
+                                    <ul class="feature-bullets" style="padding: 0; margin-top: 5px;">
+                                        <li>Spacious Interiors</li>
+                                        <li>Reclining Seats</li>
+                                        <li>Premium Comfort</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="check" class="spec-icon"></i>
+                                <div><span class="spec-label">Best For:</span> Family Trips</div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20an%20SUV"
+                            class="btn-book-card">Book SUV</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Luxury (No local image provided, keeping placeholder or using sedan fallback? User said "add these... and do not make changes". I'll keep the placeholder for Luxury as I don't have a Luxury.jpg) -->
+            <div class="flip-card animate-on-scroll delay-100">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fleet-img-wrapper"><img
+                                src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80"
+                                alt="Luxury"></div>
+                        <div class="fleet-info-front">
+                            <h3>Luxury</h3>
+                            <p style="color: #aaa; margin-top: 5px;">Fortuner, BMW, Camry</p>
+                            <div class="flip-hint">Flip to see specs <i data-lucide="arrow-right" size="16"></i>
+                            </div>
+                            <button class="btn-view-specs-mobile">Tap to View Specs</button>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3
+                            style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                            Luxury Specs</h3>
+
+                        <div class="specs-container">
+                            <div class="spec-item"><i data-lucide="users" class="spec-icon"></i>
+                                <div><span class="spec-label">Capacity:</span> 6-7 VIP Pax</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="crown" class="spec-icon"></i>
+                                <div><span class="spec-label">Experience:</span> VIP / Business</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="briefcase" class="spec-icon"></i>
+                                <div><span class="spec-label">Luggage:</span> 5 Large Bags</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="music" class="spec-icon"></i>
+                                <div>
+                                    <span class="spec-label">Features:</span>
+                                    <ul class="feature-bullets" style="padding: 0; margin-top: 5px;">
+                                        <li>Premium Sound</li>
+                                        <li>Leather Seats</li>
+                                        <li>Privacy Tint</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="star" class="spec-icon"></i>
+                                <div><span class="spec-label">Best For:</span> Weddings, VIP</div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20a%20Luxury%20Car"
+                            class="btn-book-card">Book Luxury</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Tempo Traveller -->
+            <div class="flip-card animate-on-scroll">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fleet-img-wrapper"><img src="Tempo.png" alt="Tempo Traveller"></div>
+                        <div class="fleet-info-front">
+                            <h3>Tempo Traveller</h3>
+                            <p style="color: #aaa; margin-top: 5px;">Force Toofan / Traveller</p>
+                            <div class="flip-hint">Flip to see specs <i data-lucide="arrow-right" size="16"></i>
+                            </div>
+                            <button class="btn-view-specs-mobile">Tap to View Specs</button>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3
+                            style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                            Traveller Specs</h3>
+
+                        <div class="specs-container">
+                            <div class="spec-item"><i data-lucide="users" class="spec-icon"></i>
+                                <div><span class="spec-label">Capacity:</span> 12-14 Passengers</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="thermometer" class="spec-icon"></i>
+                                <div><span class="spec-label">Climate:</span> Each Seat AC</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="briefcase" class="spec-icon"></i>
+                                <div><span class="spec-label">Luggage:</span> Carrier Top</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="bus" class="spec-icon"></i>
+                                <div>
+                                    <span class="spec-label">Features:</span>
+                                    <ul class="feature-bullets" style="padding: 0; margin-top: 5px;">
+                                        <li>Push Back Seats</li>
+                                        <li>Aisle Space</li>
+                                        <li>Sound System</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="map" class="spec-icon"></i>
+                                <div><span class="spec-label">Best For:</span> Pilgrimage/Tours</div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20a%20Tempo%20Traveller"
+                            class="btn-book-card">Book Group Travel</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Mini -->
+            <div class="flip-card animate-on-scroll delay-100">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="fleet-img-wrapper"><img src="Mini.jpg" alt="Mini"></div>
+                        <div class="fleet-info-front">
+                            <h3>Mini</h3>
+                            <p style="color: #aaa; margin-top: 5px;">Alto, Ritz, Kwid</p>
+                            <div class="flip-hint">Flip to see specs <i data-lucide="arrow-right" size="16"></i>
+                            </div>
+                            <button class="btn-view-specs-mobile">Tap to View Specs</button>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3
+                            style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">
+                            Mini Specs</h3>
+
+                        <div class="specs-container">
+                            <div class="spec-item"><i data-lucide="users" class="spec-icon"></i>
+                                <div><span class="spec-label">Capacity:</span> 4 Passengers</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="thermometer" class="spec-icon"></i>
+                                <div><span class="spec-label">Climate:</span> Basic AC</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="briefcase" class="spec-icon"></i>
+                                <div><span class="spec-label">Luggage:</span> 1-2 Small Bags</div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="battery-charging" class="spec-icon"></i>
+                                <div>
+                                    <span class="spec-label">Features:</span>
+                                    <ul class="feature-bullets" style="padding: 0; margin-top: 5px;">
+                                        <li>Fuel Efficient</li>
+                                        <li>Compact</li>
+                                        <li>Quick Rides</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="spec-item"><i data-lucide="zap" class="spec-icon"></i>
+                                <div><span class="spec-label">Best For:</span> Solo City Runs</div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/919640368633?text=I%20want%20to%20book%20a%20Mini%20Car"
+                            class="btn-book-card">Book Mini Car</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4 style="color: var(--primary-yellow);">Laxmi Narsimha Travels</h4>
+                    <p class="footer-desc">Premium taxi services in Hyderabad.</p>
+                </div>
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="fleet.html">Our Fleet</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-row"><i data-lucide="phone" color="#FFD700"></i><span>+91 96403 68633</span>
+                    </div>
+                    <div class="contact-row"><i data-lucide="mail" color="#FFD700"></i><span>info@lxtravels.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Laxmi Narsimha Travels. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="tel:09640368633" class="float-btn btn-call-float"><i data-lucide="phone"></i></a>
+        <a href="https://wa.me/919640368633" class="float-btn btn-whatsapp-float"><i data-lucide="message-circle"
+                style="fill: white;"></i></a>
+    </div>
+
+    <!-- Mobile Specs Modal -->
+    <div class="specs-modal">
+        <button class="specs-modal-close"><i data-lucide="x"></i></button>
+        <div class="specs-modal-content">
+            <!-- Content will be injected here -->
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

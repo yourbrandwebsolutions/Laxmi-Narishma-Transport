@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | Laxmi Narsimha Travels</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .pricing-table-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .pricing-card-v2 {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            transition: transform 0.3s;
+        }
+
+        .pricing-card-v2:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-yellow);
+        }
+
+        .rate-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .rate-price {
+            font-size: 1.25rem;
+            color: var(--primary-yellow);
+            font-weight: 700;
+        }
+
+        .trust-banner {
+            border: 1px solid #25D366;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 50px;
+            color: #25D366;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            background: rgba(37, 211, 102, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">Laxmi Narsimha <span>Travels</span></a>
+            <div class="hamburger"><i data-lucide="menu"></i></div>
+            <nav class="nav-links">
+                <div class="hamburger close-menu"><i data-lucide="x"></i></div>
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="fleet.html" class="nav-item">Fleet</a>
+                <a href="pricing.html" class="nav-item active">Pricing</a>
+                <a href="about.html" class="nav-item">About Us</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <a href="https://wa.me/919640368633" class="btn-book-nav">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div style="padding-top: 150px; text-align: center; padding-bottom: 50px;">
+        <h1 class="fade-in-up">Transparent <span class="text-yellow">Pricing</span></h1>
+        <p class="fade-in-up delay-100">Pay only what you see. No hidden charges.</p>
+    </div>
+
+    <section class="section-padding" style="padding-top: 0;">
+        <div class="container">
+            <div class="pricing-table-container">
+                <!-- Card 1: Local -->
+                <div class="pricing-card-v2 animate-on-scroll">
+                    <h3>Local (City)</h3>
+                    <div style="margin: 20px 0;">
+                        <span class="rate-price" style="display: block; font-size: 2rem;">₹12 - ₹15</span>
+                        <span style="color: #666;">per km</span>
+                    </div>
+                    <p style="color: #ccc; font-size: 14px;">Within city limits. Ideal for shopping and daily commute.
+                    </p>
+                </div>
+
+                <!-- Card 2: Outstation -->
+                <div class="pricing-card-v2 animate-on-scroll delay-100">
+                    <h3>Outstation</h3>
+                    <div style="margin: 20px 0;">
+                        <span class="rate-price" style="display: block; font-size: 2rem;">₹10 - ₹12</span>
+                        <span style="color: #666;">per km</span>
+                    </div>
+                    <p style="color: #ccc; font-size: 14px;">Round trips beyond city. Minimum 300km/day billing.</p>
+                </div>
+
+                <!-- Card 3: Airport -->
+                <div class="pricing-card-v2 animate-on-scroll delay-200">
+                    <h3>Airport Drop</h3>
+                    <div style="margin: 20px 0;">
+                        <span class="rate-price" style="display: block; font-size: 2rem;">₹800 - ₹1200</span>
+                        <span style="color: #666;">fixed rate</span>
+                    </div>
+                    <p style="color: #ccc; font-size: 14px;">Includes toll and parking. Stress-free transfers.</p>
+                </div>
+            </div>
+
+            <!-- Additional Charges Accordion -->
+            <div class="glass-card animate-on-scroll delay-300" style="margin-top: 40px; padding: 0;">
+                <details style="width: 100%;">
+                    <summary
+                        style="padding: 20px; cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                        <span style="color: var(--primary-yellow); font-size: 18px;">Additional Charges</span>
+                        <i data-lucide="chevron-down" style="color: var(--primary-yellow);"></i>
+                    </summary>
+                    <div style="padding: 0 20px 20px 20px; border-top: 1px solid rgba(255,255,255,0.05);">
+                        <div class="rate-row"><span>Driver Allowance</span><span class="rate-price"
+                                style="font-size: 1rem;">₹300 - ₹400 / day</span></div>
+                        <div class="rate-row"><span>Night Charges</span><span class="rate-price"
+                                style="font-size: 1rem;">25% Extra (11PM-6AM)</span></div>
+                        <div class="rate-row"><span>Waiting Charges</span><span class="rate-price"
+                                style="font-size: 1rem;">₹50 / 15 mins</span></div>
+                        <div class="rate-row"><span>Hill Station</span><span class="rate-price"
+                                style="font-size: 1rem;">₹1-2 / km extra</span></div>
+                    </div>
+                </details>
+            </div>
+            <div class="trust-banner fade-in-up delay-200">
+                <span><i data-lucide="check-circle" style="vertical-align: sub;"></i> No Hidden Charges</span>
+                <span><i data-lucide="check-circle" style="vertical-align: sub;"></i> Transparent Billing</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4 style="color: var(--primary-yellow);">Laxmi Narsimha Travels</h4>
+                    <p class="footer-desc">Premium taxi services.</p>
+                </div>
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="fleet.html">Our Fleet</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-row"><i data-lucide="phone" color="#FFD700"></i><span>+91 96403 68633</span>
+                    </div>
+                    <div class="contact-row"><i data-lucide="mail" color="#FFD700"></i><span>info@lxtravels.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Laxmi Narsimha Travels. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="tel:09640368633" class="float-btn btn-call-float"><i data-lucide="phone"></i></a>
+        <a href="https://wa.me/919640368633" class="float-btn btn-whatsapp-float"><i data-lucide="message-circle"
+                style="fill: white;"></i></a>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
